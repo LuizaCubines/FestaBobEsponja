@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/main.css">
+    <link rel="shortcut icon" href="/assests/images/favicon.ico" type="image/x-icon">
+    <title>Festa Bob Esponja</title>
+</head>
+<body>
+
+    <div id="bolhas-container"></div>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <img src="/assests/images/logo.png" alt="logo">
+                <h1>Festa Bob Esponja</h1>
+            </div>
+            <ul>
+                <li><a href="#convite">Convite</a></li>
+                <li><a href="#convidados">Convidados</a></li>
+                <li><a href="#agenda">Agenda</a></li>
+                <li><a href="#curiosidades">Curiosidades</a></li>
+                <li><a href="#jogos">Jogos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="convite" class="convite">
+            <h2>Você está convidado!</h2>
+            <p>Junte-se a nós para uma festa inesquecível no Siri Cascudo!</p>
+            <p>Data: 14 de Novembro | Horário: 15:00 às 20:00</p>
+            <p>Local: Fenda do Biquíni, Oceano Pacífico</p>
+            <p>Traje: Casual do fundo do mar</p>
+        </section>
+
+        <section id="convidados">
+            <h2>Convidados de Honra</h2>
+            <div class="galeria">
+                <div class="personagem">
+                    <img src="/assests/images/bob esponja.jpg" alt="Bob Esponja" class="personagem-img">
+                    <h3>Bob Esponja</h3>
+                    <p>O anfitrião da festa!</p>
+                </div>
+                <div class="personagem">
+                    <img src="/assests/images/patrick.png" alt="Patrick Estrela" class="personagem-img">
+                    <h3>Patrick Estrela</h3>
+                    <p>O melhor amigo!</p>
+                </div>
+                <div class="personagem">
+                    <img src="/assests/images/lulamolusco.jpg" alt="Lula Molusco" class="personagem-img">
+                    <h3>Lula Molusco</h3>
+                    <p>O artista talentoso!</p>
+                </div>
+                <div class="personagem">
+                    <img src="/assests/images/sandy.webp" alt="Sandy Bochechas" class="personagem-img">
+                    <h3>Sandy Bochechas</h3>
+                    <p>A cientista aventureira!</p>
+                </div>
+                <div class="personagem">
+                    <img src="/assests/images/seu sirigueijo.jpg" alt="Seu Siriguejo" class="personagem-img">
+                    <h3>Seu Siriguejo</h3>
+                    <p>O dono do Siri Cascudo!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="agenda" class="agenda">
+              <h2>Agenda da Festa</h2>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>15:00 - Recepção e Boas-vindas</h3>
+                <div class="detalhes-evento">
+                    <p>Chegada dos convidados e recepção com música ambiente.</p>
+                </div>
+            </div>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>15:30 - Competição de Bolhas de Sabão</h3>
+                <div class="detalhes-evento">
+                    <p>Quem faz a maior bolha? Prêmio especial para o vencedor!</p>
+                </div>
+            </div>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>16:30 - Caça ao Tesouro do Gary</h3>
+                <div class="detalhes-evento">
+                    <p>Ajude o Bob Esponja a encontrar os objetos perdidos do Gary.</p>
+                </div>
+            </div>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>17:30 - Hora do Hambúrguer de Siri</h3>
+                <div class="detalhes-evento">
+                    <p>Degustação dos famosos Hambúrgueres de Siri preparados pelo Siriguejo.</p>
+                </div>
+            </div>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>18:30 - Show de Talentos</h3>
+                <div class="detalhes-evento">
+                    <p>Apresentações especiais dos convidados. Lula Molusco tocará seu clarinete!</p>
+                </div>
+            </div>
+            <div class="evento" onclick="mostrarDetalhes(this)">
+                <h3>19:30 - Encerramento com Fogos de Artifício</h3>
+                <div class="detalhes-evento">
+                    <p>Espetáculo de luzes no fundo do mar para finalizar a festa.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="curiosidades">
+            <h2>Curiosidades do Siri Cascudo</h2>
+            <div class="curiosidades">
+                <div class="curiosidade">
+                    <h3>O Hambúrguer de Siri</h3>
+                    <p>A receita secreta do Hambúrguer de Siri é guardada a sete chaves pelo Senhor Siriguejo. Ninguém sabe exatamente o que tem dentro!</p>
+                </div>
+                <div class="curiosidade">
+                    <h3>O Clarinete do Lula Molusco</h3>
+                    <p>Lula Molusco toca clarinete desde os 5 anos de idade. Seu ídolo é o famoso Kelpy G.</p>
+                </div>
+                <div class="curiosidade">
+                    <h3>A Toca do Patrick</h3>
+                    <p>A rocha onde Patrick mora tem mais de 500 anos e foi esculpida por correntes marinhas ancestrais.</p>
+                </div>
+                <div class="curiosidade">
+                    <h3>A Casa do Bob Esponja</h3>
+                    <p>A casa do Bob Esponja é uma abacaxi que foi plantada há 10 anos na Fenda do Biquíni.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="jogos" class="jogos">
+            <h2>Jogos do Bob Esponja</h2>
+            <div class="galeria-jogos">
+                <div class="jogo">
+                    <img src="/assests/images/Battle_for_Bikini_Bottom_-_Rehydrated.jpg" alt="Bob Esponja: Battle for Bikini Bottom" class="jogo-img">
+                    <h3>Battle for Bikini Bottom</h3>
+                    <p>Ajude Bob Esponja, Patrick e Sandy a salvar a Fenda do Biquíni!</p>
+                </div>
+                <div class="jogo">
+                    <img src="/assests/images/the cosmic shake.jpg" alt="Bob Esponja: Cosmic Shake" class="jogo-img">
+                    <h3>Cosmic Shake</h3>
+                    <p>Viaje por dimensões alternativas com Bob Esponja e Patrick!</p>
+                </div>
+                <div class="jogo">
+                    <img src="/assests/images/chefedecozinha.jpg" alt="Bob Esponja: Chefe de Cozinha" class="jogo-img">
+                    <h3>Krusty Cook-Off</h3>
+                    <p>Crie sua própria cozinha na Fenda do Biquíni, decore e personalize seu restaurante, torne-se um chefe de cozinha</p>
+                </div>
+                <div class="jogo">
+                    <img src="/assests/images/lightscamerapants.jpg" alt="SpongeBob SquarePants: Lights, Camera, Pants!" class="jogo-img">
+                    <h3>Lights, Camera, Pants!</h3>
+                    <p>Participe de um programa de TV com todos os seus personagens favoritos!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+          <div class="footer-container">
+             <div class="footer-section" >
+              <h4 style="margin-left: 200px;">Links Rápidos</h4>
+              <ul>
+                  <li><a href="#convite">Convite</a></li>
+                  <li><a href="#convidados">Convidados Especiais</a>
+                  <li><a href="#agenda">Agenda</a></li>
+                  <li><a href="#curiosidades">Curiosidades</a></li>
+                  <li><a href="#jogos">Jogos</a></li>
+              </ul>
+          </div>
+           <div class="footer-section">
+              <h4 style="margin-right: 200px;">Siga-nos</h4>
+              <div class="social-links">
+                  <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                  <a href="https://www.twitter.com" target="_blank">Twitter</a>
+                  <a href="https://www.instagram.com" target="_blank">Instagram</a>
+              </div>
+          </div>
+    </footer>
+
+    <script src="/scripts/main.js"></script>
+</body>
+</html>
